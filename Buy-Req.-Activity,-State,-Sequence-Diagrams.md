@@ -1,3 +1,6 @@
-![Buy Activity diagram](https://github.com/user-attachments/assets/39e41dc2-8897-48ca-98c1-bed835eb6f14)
-![Buy Sequence Diagram](https://github.com/user-attachments/assets/20072671-0e7f-446a-9d61-3530b181aefc)
-![Buy State diagram](https://github.com/user-attachments/assets/c38f4d29-db07-41ee-ac07-afa9fd359b45)
+**Activity Diagram**
+![Buy Activity diagram (1)](https://github.com/user-attachments/assets/da653e66-1735-4200-9935-163ab516947c)
+**State Diagram**
+![Buy State diagram](https://github.com/user-attachments/assets/077a0e2d-270f-4c36-a04c-648b86105f09)
+**Sequence Diagram**
+![Buy Sequence Diagram (1)](https://github.com/user-attachments/assets/a03c699b-1e62-451c-84fe-5f03397648a2)
