@@ -1,3 +1,4 @@
+## Users
 ID: US-101
 Title: Browse products
 Story: As any user, I want to browse product categories so that I can explore different items available.
@@ -26,6 +27,7 @@ ID: US-107
 Title: Create Support Ticket
 Story: As any user, I want to create a support ticket.
 
+## Buyer
 ID: US-201
 Title: Buyer Account Creation 
 Story: As a buyer, I want to create an account that can buy products.
@@ -70,6 +72,7 @@ ID: US-211
 Title: Return Product
 Story: As a buyer, I want to return a product.
 
+## Seller
 ID: US-301
 Title: Seller Account Creation
 Story: As a registered business (seller), I want to be able to be confirmed as a business by the software engineers/website and be able to sell products I have.
@@ -102,6 +105,7 @@ ID: US-307
 Title: Report Buyer
 Story: As a registered business, I want to report a buyer.
 
+## Admin
 ID: US-401
 Title: Admin Account Creation
 Story: As an admin, I would like to receive an account by the software engineers made purposefully for admins to handle the website.
