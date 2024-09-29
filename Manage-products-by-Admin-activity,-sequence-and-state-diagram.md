@@ -1,6 +1,7 @@
-Sequence Diagram
-![Sequence Diagram](https://github.com/user-attachments/assets/a446f9cb-dc51-42c9-8765-6cff86229121)
-Activity Diagram
-![Activity Diagram](https://github.com/user-attachments/assets/8fc87c42-2805-48f1-b546-0454f8461794)
-State Diagram
-![State diagram](https://github.com/user-attachments/assets/60f806e3-3cb2-4c35-b7c6-e54b74965055)
+Activity
+![Activity Diagram (1)](https://github.com/user-attachments/assets/cca4e243-ba21-4a5c-acee-235f8751fe4e)
+State
+![State diagram (1)](https://github.com/user-attachments/assets/53186bde-7096-401e-871b-d010641b9525)
+Sequence
+![Sequence Diagram (1)](https://github.com/user-attachments/assets/4dbf5465-8129-4e84-9c72-31c480c8f6b2)
+
