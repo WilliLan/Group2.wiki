@@ -1,4 +1,3 @@
-# Meeting Times
 
 ## Sprint 1
 01. 08/26/24 (3:30-4:30) *Lab1* Create Group, self introductions, Create Git Repo, Create GroupMe
