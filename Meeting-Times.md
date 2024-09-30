@@ -13,3 +13,4 @@
 09. 09/23/24 (3:30-4:20) [Lab4] Work on the necessary diagrams, ask TA for assistance with examples, discuss next meeting. 
 10. 09/28/24 (5:30-8:00) Finished Use Case Diagrams, UML Class Diagrams and discussed sequence, activity, and state diagrams.
 11. 09/29/24 (1:00-6:30) Finished Architecture and Component Diagrams. Finished individual sequence, activity, and state diagrams. Push Sprint 2 tasks.
+12. 09/30/24 (3:30-4:20) [Lab5] Finalization on Sprint 2, confirmation with TA.
