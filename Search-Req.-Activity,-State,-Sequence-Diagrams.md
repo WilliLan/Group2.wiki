@@ -1,5 +1,5 @@
 **State Diagram**
-![Search State Diagram (1)](https://github.com/user-attachments/assets/5ba1b133-22b2-472b-881c-05d704bfcdaa)
+![Search State Diagram (2)](https://github.com/user-attachments/assets/3b0e4e76-6900-4cbf-a37a-954028533b79)
 
 **Activity Diagram**
 ![Search Activity Diagram (1)](https://github.com/user-attachments/assets/22c66515-ebc5-4b03-a7df-92ac9e884092)
