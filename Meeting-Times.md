@@ -15,7 +15,7 @@
 11. 09/29/24 (1:00-6:30) Finished Architecture and Component Diagrams. Finished individual sequence, activity, and state diagrams. Push Sprint 2 tasks.
 12. 09/30/24 (3:30-4:20) [Lab5] Finalization on Sprint 2, confirmation with TA.
 
-##Sprint 3
+## Sprint 3
 13. 10/07/24 (3:30-4:20)[Lab 6] Discussed with each other and the TA on how to start coding.
 14. 10/14/24 (3:30-4:20)[Lab 7] Started coding with Django and HTML on front end development.
 15. 10/16/24 (12:00-3:00) Fixed up the front end code.
